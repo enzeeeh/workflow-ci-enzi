@@ -1,0 +1,24 @@
+digest: 4e9f2975
+name: dataset
+profile: '{"num_rows": 5616, "num_elements": 129168}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "gender", "required": true},
+  {"type": "long", "name": "SeniorCitizen", "required": true}, {"type": "long", "name":
+  "Partner", "required": true}, {"type": "long", "name": "Dependents", "required":
+  true}, {"type": "double", "name": "tenure", "required": true}, {"type": "long",
+  "name": "PhoneService", "required": true}, {"type": "long", "name": "MultipleLines",
+  "required": true}, {"type": "long", "name": "OnlineSecurity", "required": true},
+  {"type": "long", "name": "OnlineBackup", "required": true}, {"type": "long", "name":
+  "DeviceProtection", "required": true}, {"type": "long", "name": "TechSupport", "required":
+  true}, {"type": "long", "name": "StreamingTV", "required": true}, {"type": "long",
+  "name": "StreamingMovies", "required": true}, {"type": "long", "name": "PaperlessBilling",
+  "required": true}, {"type": "double", "name": "MonthlyCharges", "required": true},
+  {"type": "double", "name": "TotalCharges", "required": true}, {"type": "long", "name":
+  "InternetService_Fiber optic", "required": true}, {"type": "long", "name": "InternetService_No",
+  "required": true}, {"type": "long", "name": "Contract_One year", "required": true},
+  {"type": "long", "name": "Contract_Two year", "required": true}, {"type": "long",
+  "name": "PaymentMethod_Credit card (automatic)", "required": true}, {"type": "long",
+  "name": "PaymentMethod_Electronic check", "required": true}, {"type": "long", "name":
+  "PaymentMethod_Mailed check", "required": true}]}'
+source: '{"tags": {"mlflow.user": "User-DT", "mlflow.source.name": "modelling.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "ccb302620c951e32dc3d12abc0fe5657e5ba05b1"}}'
+source_type: code

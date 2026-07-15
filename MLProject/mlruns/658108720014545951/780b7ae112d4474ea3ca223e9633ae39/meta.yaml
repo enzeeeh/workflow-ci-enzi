@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Enzi-Folder/personal-project/dicoding-monitoring-sistem-machine-learning/Workflow-CI/MLProject/mlruns/658108720014545951/780b7ae112d4474ea3ca223e9633ae39/artifacts
+end_time: 1784097475270
+entry_point_name: ''
+experiment_id: '658108720014545951'
+lifecycle_stage: active
+run_id: 780b7ae112d4474ea3ca223e9633ae39
+run_name: bemused-gull-871
+run_uuid: 780b7ae112d4474ea3ca223e9633ae39
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784097302758
+status: 3
+tags: []
+user_id: User-DT
