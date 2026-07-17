@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Enzi-Folder/personal-project/dicoding-monitoring-sistem-machine-learning/Workflow-CI/MLProject/mlruns/658108720014545951/46b10bb551ed446886adbe1889f67474/artifacts
+end_time: 1784256096516
+entry_point_name: ''
+experiment_id: '658108720014545951'
+lifecycle_stage: active
+run_id: 46b10bb551ed446886adbe1889f67474
+run_name: luminous-sloth-19
+run_uuid: 46b10bb551ed446886adbe1889f67474
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784256091029
+status: 3
+tags: []
+user_id: runner
